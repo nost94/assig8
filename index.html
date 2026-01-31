@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>שאלון הסטוריה כייפי</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>בדקו את הידע שלכם בנושאים רנדומליים במקום ללמוד למבחנים!</h1>
+    </header>
+
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <nav id="main-menu">
+        <span onclick="goToPage(0)">שאלה 1</span>
+        <span onclick="goToPage(1)">שאלה 2</span>
+        <span onclick="goToPage(2)">שאלה 3</span>
+        <span onclick="goToPage(3)">שאלה 4</span>
+        <span onclick="goToPage(4)">שאלה 5</span>
+    </nav>
+
+    <main id="quiz-container">
+        <div class="question-page" id="page-0">
+       
+            <h3>1. איפה גמרו את נפוליאון?</h3>
+            <img src="napoleon.jpg" alt="נפוליאון" style="width: 100%; max-width: 100px; height: 100px; object-fit: cover; border-radius: 10px; margin: 0 auto 20px auto;>
+            <div class="answers">
+                <p class="answer" data-points="30" onclick="selectAnswer(this, 0)">א. ווטרלו</p>
+                <p class="answer" data-points="0" onclick="selectAnswer(this, 0)">ב. ג'וזפינה טיפלה בו ראשונה</p>
+                <p class="answer" data-points="20" onclick="selectAnswer(this, 0)">ג.  רוסיה</p>
+                </div>
+            </div>
+
+        <div class="question-page" id="page-1">
+            <h3>מה זה רנסנס?</h3>
+            <img src="renai.jpg" alt="רנסנס" style="width: 100%; max-width: 100px; height: 100px; object-fit: cover; border-radius: 10px; margin: 0 auto 20px auto;>
+            <div class="answers">
+                <p class="answer" data-points="20" onclick="selectAnswer(this, 1)">א. זה אומנות או משהו כזה</p>
+                <p class="answer" data-points="20" onclick="selectAnswer(this, 1)">ב. הומניזם וכאלה</p>
+                <p class="answer" data-points="0" onclick="selectAnswer(this, 1)">ג. זה האלבום החדש של טיילור סוויפט?</p>
+            </div>
+        </div>
+
+        <div class="question-page" id="page-2">
+            <h3>מה היה מיוחד במלכה ויקטוריה?</h3>
+            <img src="victoria.jpg" alt="ויקטוריאני" style="width: 100%; max-width: 100px; height: 100px; object-fit: cover; border-radius: 10px; margin: 0 auto 20px auto;>
+            <div class="answers">
+                <p class="answer" data-points="30" onclick="selectAnswer(this, 2)">א. הפכה את הממלכה הבריטית לgreat again</p>
+                <p class="answer" data-points="30" onclick="selectAnswer(this, 2)">ב. היא אישה בשלטון, זה כבר מרשים</p>
+                <p class="answer" data-points="30" onclick="selectAnswer(this, 2)">ג. היא המלכה הראשונה שנסעה ברכבת</p>
+                </div>
+        </div>
+
+        <div class="question-page" id="page-3">
+            <h3>מה היה הקטע של קולנוע גרמני בשנות ה20 של המאה הקודמת?</h3>
+            <img src="caligari.jpg" alt="שנות ה20" style="width: 100%; max-width: 100px; height: 75px; object-fit: cover; border-radius: 10px; margin: 0 auto 20px auto;>
+            <div class="answers">
+                <p class="answer" data-points="20" onclick="selectAnswer(this, 3)">א. היה אפלולי וכאלה</p>
+                <p class="answer" data-points="30" onclick="selectAnswer(this, 3)">ב. התעסק בדברים כמו טראומה נפשית ומגדר</p>
+                <p class="answer" data-points="10" onclick="selectAnswer(this, 3)">ג. עוד לא התחלתי ללמוד עזבי אותי</p>
+                </div>
+        </div>
+
+        <div class="question-page" id="page-4">
+            <h3>מי הנשיא של ארצות הברית?</h3>
+            <img src="murica.jpg" alt="עכשיו" style="width: 100%; max-width: 100px; height: 100px; object-fit: cover; border-radius: 10px; margin: 0 auto 20px auto;>
+            <div class="answers">
+                <p class="answer" data-points="30" onclick="selectAnswer(this, 4)">א. דונאלד טראמפ</p>
+                <p class="answer" data-points="10" onclick="selectAnswer(this, 4)">ב. סידני סוויני</p>
+                <p class="answer" data-points="20" onclick="selectAnswer(this, 4)">ג. ברק אובמה</p>
+            </div>
+</div>
+
+        <div class="question-page" id="page-5">
+    <h2>התוצאה שלך היא..........</h2>
+    <div id="result-display">
+        <h3 id="result-title">מחשב תוצאות...</h3>
+        <p id="result-description"></p>
+        <img id="result-image" src="done.jpg" alt="תוצאה" style="width: 100%; max-width: 400px; height: 250px; object-fut: cover; border-radius: 10px; margin: 0 auto 20px auto;">
+    </div>
+    <br>
+    <span class="nav-button" onclick="location.reload()">רוצה לנסות שוב?</span>
+</div>
+    </main>
+
+    <footer id="navigation-controls">
+        <span id="prevBtn" class="nav-button">חזור</span>
+        <span id="nextBtn" class="nav-button">יאאלה ממשיכים</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
